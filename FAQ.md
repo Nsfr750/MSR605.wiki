@@ -12,7 +12,7 @@ The application is designed to work on:
 - macOS (Intel and Apple Silicon)
 
 ### Where can I download the latest version?
-You can download the latest release from our [GitHub Releases](https://github.com/yourusername/MSR605/releases) page.
+You can download the latest release from our [GitHub Releases](https://github.com/Nsfr750/MSR605/releases) page.
 
 ## Installation
 
@@ -102,7 +102,7 @@ We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.
 Yes, the application provides a Python API for integration with other applications. See the [API Documentation](API.md) for details.
 
 ### How do I report a bug?
-Please open an issue on our [GitHub Issues](https://github.com/yourusername/MSR605/issues) page with the following information:
+Please open an issue on our [GitHub Issues](https://github.com/Nsfr750/MSR605/issues) page with the following information:
 - Steps to reproduce the issue
 - Expected behavior
 - Actual behavior
@@ -113,11 +113,8 @@ Please open an issue on our [GitHub Issues](https://github.com/yourusername/MSR6
 
 ### Where can I get help?
 - Check the [User Guide](user_guide.md) for detailed instructions
-- Search or post on our [GitHub Discussions](https://github.com/yourusername/MSR605/discussions)
+- Search or post on our [GitHub Discussions](https://github.com/Nsfr750/MSR605/discussions)
 - Email support@example.com for direct assistance
-
-### Is there a community forum?
-Yes, you can join our community forum at [forum.example.com](https://forum.example.com) to ask questions and share experiences with other users.
 
 ## Legal
 
@@ -128,4 +125,4 @@ This software is licensed under the GPLv3 License. See the [LICENSE](LICENSE) fi
 Yes, the GPLv3 license allows for commercial use, but be aware of the license requirements regarding distribution of source code for any modifications you make.
 
 ### Where can I find the source code?
-The complete source code is available on [GitHub](https://github.com/yourusername/MSR605).
+The complete source code is available on [GitHub](https://github.com/Nsfr750/MSR605).
