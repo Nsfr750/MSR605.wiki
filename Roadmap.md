@@ -4,20 +4,19 @@ This document outlines the development roadmap for the MSR605 Card Reader/Writer
 
 ## 🚀 Upcoming Features (Planned)
 
-### v2.4.0 - Enhanced UI/UX
-- [ ] Dark/Light theme support
-- [ ] Customizable keyboard shortcuts
+## 🚀 Upcoming Features (Planned)
+
+### v2.4.5 - Advanced Card Operations
 - [ ] Improved card reading/writing interface
-- [ ] Enhanced error handling and user feedback
+- [ ] Support for additional card formats
 
 ### v2.5.0 - Advanced Card Operations
-- [ ] Support for additional card formats
+- [ ] Enhanced error handling and user feedback
 - [ ] Batch processing of multiple cards
 - [ ] Template system for common card operations
 - [ ] Advanced data validation
 
 ### v3.0.0 - Cloud Integration
-- [ ] Secure cloud backup for card data
 - [ ] Multi-device synchronization
 - [ ] Web-based management portal
 - [ ] API for third-party integrations
