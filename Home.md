@@ -8,7 +8,6 @@ Welcome to the MSR605 Card Reader/Writer user guide! This document will help you
 3. [Reading Cards](#reading-cards)
 4. [Writing Cards](#writing-cards)
 5. [Configuration](#configuration)
-6. [Troubleshooting](#troubleshooting)
 
 ## Installation
 
